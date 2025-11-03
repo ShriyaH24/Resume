@@ -36,13 +36,6 @@ section {
   line-height: 1.6;
 }
 
-.profile-pic {
-  width: 150px;
-  border-radius: 50%;
-  display: block;
-  margin: 10px auto;
-}
-
 h2, h3 {
   color: #4b79a1;
 }
